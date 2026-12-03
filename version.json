@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "1.57",
-  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.57/DARK-MUSIC.apk",
-  "sha256": "a1b5da6e3cbd7eae19da01b2530df99cd0a0fbf6ae5c814b7c8e54541ac39463",
-  "changelog": "Registro errori: non segnala più le interruzioni normali (per esempio quando salti un brano mentre si sta ancora caricando)."
+  "versionCode": 59,
+  "versionName": "1.58",
+  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.58/DARK-MUSIC.apk",
+  "sha256": "8569a885af1f3531c1bc9740a4b2a66bad2aa7c32b33501ac4de96742e4b50d2",
+  "changelog": "Versione 1.58\n- Nuova identità grafica DARK MUSIC con energia blu e rossa.\n- Nuovo logo e icone app.\n- Nuovi sfondi verticali e orizzontali integrati nell'interfaccia."
 }
