@@ -1,7 +1,7 @@
 {
-  "versionCode": 61,
-  "versionName": "1.60",
-  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.60/DARK-MUSIC.apk",
-  "sha256": "00af12e4ca138943c7b7c0191452bde15be25dcb49ca9cfa93e6229b20999951",
-  "changelog": "Versione 1.60\n- Nuovo sfondo elettrico fuoco e ghiaccio in alta definizione, anche in orizzontale per TV e tablet.\n- Testi e pulsanti più leggibili sopra il nuovo sfondo.\n- Finestra di aggiornamento più ordinata: elenco delle novità senza trattini doppi."
+  "versionCode": 62,
+  "versionName": "1.61",
+  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.61/DARK-MUSIC.apk",
+  "sha256": "ffdd8ff99b553584db8e5c55da2865aaefe52e88fbc0aa5fd7c76e7df9c43530",
+  "changelog": "Versione 1.61\n- Nuovo sfondo elettrico nitido, disegnato in alta definizione, anche in orizzontale per TV e tablet.\n- Brani YouTube rimossi, privati o bloccati: l'app non li riprova più a vuoto e passa subito al brano dopo.\n- Messaggio chiaro \"Brano non disponibile: passo al successivo\" al posto del silenzio."
 }
