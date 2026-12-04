@@ -1,7 +1,7 @@
 {
-  "versionCode": 60,
-  "versionName": "1.59",
-  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.59/DARK-MUSIC.apk",
-  "sha256": "96650482ccaba50563bd479d70436732d5cfb88b88e3c1d3246f053615a8ce35",
-  "changelog": "Versione 1.59\n- Icona adattiva: su Android 8 e successivi non compare più dentro un cerchio bianco.\n- Sfondo elettrico più visibile in tutta l'app.\n- Banner e supporto per TV e Fire TV: l'app compare con la sua immagine."
+  "versionCode": 61,
+  "versionName": "1.60",
+  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.60/DARK-MUSIC.apk",
+  "sha256": "00af12e4ca138943c7b7c0191452bde15be25dcb49ca9cfa93e6229b20999951",
+  "changelog": "Versione 1.60\n- Nuovo sfondo elettrico fuoco e ghiaccio in alta definizione, anche in orizzontale per TV e tablet.\n- Testi e pulsanti più leggibili sopra il nuovo sfondo.\n- Finestra di aggiornamento più ordinata: elenco delle novità senza trattini doppi."
 }
