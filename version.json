@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "1.61",
-  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.61/DARK-MUSIC.apk",
-  "sha256": "ffdd8ff99b553584db8e5c55da2865aaefe52e88fbc0aa5fd7c76e7df9c43530",
-  "changelog": "Versione 1.61\n- Nuovo sfondo elettrico nitido, disegnato in alta definizione, anche in orizzontale per TV e tablet.\n- Brani YouTube rimossi, privati o bloccati: l'app non li riprova più a vuoto e passa subito al brano dopo.\n- Messaggio chiaro \"Brano non disponibile: passo al successivo\" al posto del silenzio."
+  "versionCode": 63,
+  "versionName": "1.62",
+  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.62/DARK-MUSIC.apk",
+  "sha256": "96616395a6124d046227703ab6671a4791ff137b0126ca4bd1d7d3af025be3a0",
+  "changelog": "Versione 1.62\n- Fire TV e Android TV: tutti i pulsanti si raggiungono col telecomando e quello selezionato ha un riquadro ben visibile.\n- Tasti del telecomando: play/pausa, avanti, indietro e avanzamento veloce funzionano da qualsiasi schermata.\n- Lettore a schermo intero: il telecomando resta nei suoi controlli e parte dal tasto play."
 }
