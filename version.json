@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "1.62",
-  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.62/DARK-MUSIC.apk",
-  "sha256": "96616395a6124d046227703ab6671a4791ff137b0126ca4bd1d7d3af025be3a0",
-  "changelog": "Versione 1.62\n- Fire TV e Android TV: tutti i pulsanti si raggiungono col telecomando e quello selezionato ha un riquadro ben visibile.\n- Tasti del telecomando: play/pausa, avanti, indietro e avanzamento veloce funzionano da qualsiasi schermata.\n- Lettore a schermo intero: il telecomando resta nei suoi controlli e parte dal tasto play."
+  "versionCode": 64,
+  "versionName": "1.63",
+  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.63/DARK-MUSIC.apk",
+  "sha256": "35f32682cb75ea165cebff69ba48dd632cd00b3ea0c5f543ef734773116bf2c5",
+  "changelog": "Versione 1.63\n- Riproduzione più affidabile: quando YouTube rifiuta un brano (errore di sorgente), l'app prova subito un altro formato audio dello stesso brano invece di ripetere lo stesso link.\n- Brani Spotify: a ogni nuovo tentativo si usa un link audio diverso, così non restano bloccati sullo stesso errore.\n- Richieste a YouTube più compatibili: l'app si presenta con l'identità giusta per ogni tipo di link, riducendo i rifiuti."
 }
