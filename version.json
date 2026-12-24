@@ -1,7 +1,7 @@
 {
-  "versionCode": 66,
-  "versionName": "1.65",
-  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.65/DARK-MUSIC.apk",
-  "sha256": "eb702daa743d956f7aa40e623829a4f03fb4127d74fd9de689445c3d7a126db1",
-  "changelog": "Versione 1.64\n- Aggiornato il motore di ricerca e riproduzione (NewPipe Extractor 0.27.2): correzioni per YouTube e miglioramenti di stabilità."
+  "versionCode": 67,
+  "versionName": "1.66",
+  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.66/DARK-MUSIC.apk",
+  "sha256": "3382e1e69be344acd915a748f898119f4d0ba42a9ebfa7a5334c5d5a7cebd6ec",
+  "changelog": "Versione 1.66\n- Ripristinato il motore di ricerca della versione precedente, che funzionava meglio.\n- Registro errori più dettagliato: ricerche e brani che non partono ora spiegano il motivo."
 }
