@@ -1,7 +1,7 @@
 {
-  "versionCode": 65,
-  "versionName": "1.64",
-  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.64/DARK-MUSIC.apk",
-  "sha256": "720e2b15b2d48a4930873169528f659f837d298da486ed88014d14e2e68c44f3",
-  "changelog": "Versione 1.64\n- Aggiornato il motore di ricerca e riproduzione (NewPipe Extractor 0.27.2): correzioni per YouTube e miglioramenti di stabilità.\n\nVersione 1.63\n- Riproduzione più affidabile: quando YouTube rifiuta un brano (errore di sorgente), l'app prova subito un altro formato audio dello stesso brano invece di ripetere lo stesso link.\n- Brani Spotify: a ogni nuovo tentativo si usa un link audio diverso, così non restano bloccati sullo stesso errore.\n- Richieste a YouTube più compatibili: l'app si presenta con l'identità giusta per ogni tipo di link, riducendo i rifiuti."
+  "versionCode": 66,
+  "versionName": "1.65",
+  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.65/DARK-MUSIC.apk",
+  "sha256": "eb702daa743d956f7aa40e623829a4f03fb4127d74fd9de689445c3d7a126db1",
+  "changelog": "Versione 1.64\n- Aggiornato il motore di ricerca e riproduzione (NewPipe Extractor 0.27.2): correzioni per YouTube e miglioramenti di stabilità."
 }
