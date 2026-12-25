@@ -1,7 +1,7 @@
 {
-  "versionCode": 68,
-  "versionName": "1.67",
-  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.67/DARK-MUSIC.apk",
-  "sha256": "943b405406ec573046c9c2508aaac75b81bd6b78031cff1f9c50a1c44201e767",
-  "changelog": "Versione 1.67\n- Ricerche più stabili: meno richieste contemporanee e nuovo tentativo automatico quando YouTube non risponde bene.\n- Registro errori più dettagliato."
+  "versionCode": 69,
+  "versionName": "1.68",
+  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.68/DARK-MUSIC.apk",
+  "sha256": "1f3b8f962b0e7db30014788b79206486b3c0dc02fa3b9289f599361c8e47e018",
+  "changelog": "Versione 1.68\n- Meno richieste a YouTube: le ricerche recenti vengono ricordate e la Home carica meno artisti insieme.\n- Se YouTube blocca temporaneamente le richieste, l'app fa una pausa di 5 minuti invece di insistere."
 }
