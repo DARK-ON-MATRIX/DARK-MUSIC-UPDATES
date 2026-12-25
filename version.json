@@ -1,7 +1,7 @@
 {
-  "versionCode": 67,
-  "versionName": "1.66",
-  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.66/DARK-MUSIC.apk",
-  "sha256": "3382e1e69be344acd915a748f898119f4d0ba42a9ebfa7a5334c5d5a7cebd6ec",
-  "changelog": "Versione 1.66\n- Ripristinato il motore di ricerca della versione precedente, che funzionava meglio.\n- Registro errori più dettagliato: ricerche e brani che non partono ora spiegano il motivo."
+  "versionCode": 68,
+  "versionName": "1.67",
+  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.67/DARK-MUSIC.apk",
+  "sha256": "943b405406ec573046c9c2508aaac75b81bd6b78031cff1f9c50a1c44201e767",
+  "changelog": "Versione 1.67\n- Ricerche più stabili: meno richieste contemporanee e nuovo tentativo automatico quando YouTube non risponde bene.\n- Registro errori più dettagliato."
 }
