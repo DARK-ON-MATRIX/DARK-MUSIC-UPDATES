@@ -1,7 +1,7 @@
 {
-  "versionCode": 70,
-  "versionName": "1.69",
-  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.69/DARK-MUSIC.apk",
-  "sha256": "11e4cbd23ae6cf9cf95efe33f34562f3d75ffd9f3629d42ea89f5a7251c3b30d",
-  "changelog": "Versione 1.69\n- Quando YouTube blocca le richieste, la musica si ferma sul brano invece di scorrere tutta la coda.\n- Pausa anche per il controllo anti-bot di YouTube.\n\nVersione 1.68\n- Meno richieste a YouTube: le ricerche recenti vengono ricordate e la Home carica meno artisti insieme.\n- Se YouTube blocca temporaneamente le richieste, l'app fa una pausa di 5 minuti invece di insistere."
+  "versionCode": 71,
+  "versionName": "1.70",
+  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.70/DARK-MUSIC.apk",
+  "sha256": "3f83956fcfbe5ef24a2871084ec5cb1c6ee5fc8252a8be709ec2ab79602488e6",
+  "changelog": "Versione 1.70\n- I brani Spotify già trovati vengono ricordati: si ascoltano senza rifare la ricerca.\n\nVersione 1.69\n- Quando YouTube blocca le richieste, la musica si ferma sul brano invece di scorrere tutta la coda.\n- Pausa anche per il controllo anti-bot di YouTube.\n\nVersione 1.68\n- Meno richieste a YouTube: le ricerche recenti vengono ricordate e la Home carica meno artisti insieme.\n- Se YouTube blocca temporaneamente le richieste, l'app fa una pausa di 5 minuti invece di insistere."
 }
