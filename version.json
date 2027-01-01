@@ -1,7 +1,7 @@
 {
-  "versionCode": 72,
-  "versionName": "1.71",
-  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.71/DARK-MUSIC.apk",
-  "sha256": "aa64ce0f591de0d4bb1c9a6687d89ae04b3e4fe2b28ce82c22c4dbdac93f5ff0",
-  "changelog": "Versione 1.71\n- SoundCloud: corretto un errore di riproduzione dopo aver riaperto l'app.\n- I brani non disponibili vengono saltati invece di essere riprovati di continuo.\n- Se un link non funziona, dopo pochi tentativi si passa al brano successivo.\n\nVersione 1.70\n- I brani Spotify già trovati vengono ricordati: si ascoltano senza rifare la ricerca.\n\nVersione 1.69\n- Quando YouTube blocca le richieste, la musica si ferma sul brano invece di scorrere tutta la coda.\n- Pausa anche per il controllo anti-bot di YouTube.\n\nVersione 1.68\n- Meno richieste a YouTube: le ricerche recenti vengono ricordate e la Home carica meno artisti insieme.\n- Se YouTube blocca temporaneamente le richieste, l'app fa una pausa di 5 minuti invece di insistere."
+  "versionCode": 73,
+  "versionName": "1.72",
+  "apkUrl": "https://github.com/DARK-ON-MATRIX/DARK-MUSIC-UPDATES/releases/download/v1.72/DARK-MUSIC.apk",
+  "sha256": "0e0f7b8e3eb8317ddf04ce0b1a706a1b866be1c52d47cdf9150f8d02845cbba0",
+  "changelog": "Versione 1.72\n- Aggiornata la libreria NewPipe Extractor alla versione v0.27.3.\n- SoundCloud: la nuova versione dell'estrattore riutilizza i permalink dell'API widget durante la risoluzione dei link, riducendo le richieste e migliorando l'efficienza.\n- Player e interfaccia invariati in questo aggiornamento.\n- Nota: questo aggiornamento della libreria non garantisce la risoluzione dei blocchi HTTP 403 di YouTube; la gestione anti-blocco sarà affrontata separatamente.\n\nVersione 1.71\n- SoundCloud: corretto un errore di riproduzione dopo aver riaperto l'app.\n- I brani non disponibili vengono saltati invece di essere riprovati di continuo.\n- Se un link non funziona, dopo pochi tentativi si passa al brano successivo.\n\nVersione 1.70\n- I brani Spotify già trovati vengono ricordati: si ascoltano senza rifare la ricerca.\n\nVersione 1.69\n- Quando YouTube blocca le richieste, la musica si ferma sul brano invece di scorrere tutta la coda.\n- Pausa anche per il controllo anti-bot di YouTube.\n\nVersione 1.68\n- Meno richieste a YouTube: le ricerche recenti vengono ricordate e la Home carica meno artisti insieme.\n- Se YouTube blocca temporaneamente le richieste, l'app fa una pausa di 5 minuti invece di insistere."
 }
